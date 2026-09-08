@@ -19,11 +19,7 @@ We help teams, organizations, and enterprises streamline their roster management
 Explore our projects and repositories to get started:
 
 - Check out our [organization page](https://github.com/Peak-Roster)
-- Browse our [repositories](https://github.com/orgs/Peak-Roster/repositories)
 
-## 💡 Contributing
-
-We welcome contributions! Check out individual repository guidelines for how to contribute.
 
 ## 📞 Get in Touch
 
